@@ -1,0 +1,15 @@
+# Local dev artifacts — don't push these to GitHub
+
+# macOS noise
+.DS_Store
+**/.DS_Store
+
+# Auto-generated screenshots from screenshot.sh
+temporary screenshots/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
